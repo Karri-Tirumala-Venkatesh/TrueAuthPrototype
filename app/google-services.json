@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "736814573350",
+    "project_id": "trueauthprototype",
+    "storage_bucket": "trueauthprototype.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:736814573350:android:0e3da2e0c1f1e8bdbf43e7",
+        "android_client_info": {
+          "package_name": "com.example.trueauthprototype"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDC6DueEwCoBNj5hLwn_Cs9cxY4VzxX9tE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
